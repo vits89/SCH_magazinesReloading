@@ -10,7 +10,7 @@ To reload, simply drag a magazine from which rounds will be removed and drop it 
 
 ## Demo video
 
-Demo video can be viewed on [YouTube](https://youtu.be/l1Aq5MGwbmI).
+Demo video can be viewed on [YouTube](https://youtu.be/PgiB3X8ZRRA).
 
 ## Installation
 
