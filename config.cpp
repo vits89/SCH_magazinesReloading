@@ -7,7 +7,7 @@ class CfgPatches
 		name = "$STR_SCH_magazinesReloading_about_name";
 		author = "Schatten";
 		url = "https://github.com/vits89";
-		requiredVersion = 2.18;
+		requiredVersion = 2.22;
 		requiredAddons[] =
 		{
 			"A3_Language_F",

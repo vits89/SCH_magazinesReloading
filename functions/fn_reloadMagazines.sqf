@@ -111,11 +111,11 @@ for "_n" from 1 to _ammoCount do {
 	]));
 };
 
+stopSound _soundId;
+
 if (!(isNull _display)) then {
 	uiSleep 0.25;
 };
-
-stopSound _soundId;
 
 if (!(isNull (_magazineForInsertingAmmo select 3))) then {
 	(_magazineForInsertingAmmo select 3) addMagazineAmmoCargo [
