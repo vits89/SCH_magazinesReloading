@@ -1,3 +1,11 @@
+v1.5.1
+
+Changed: the game version required for the mod to 2.22.
+Changed: the link to the demo video.
+Fixed: the reload sound could start playing after the reload had already finished.
+Fixed: some compiled scripts were missing.
+
+
 v1.5.0
 
 Added: magazine markers, i.e. now you will see which magazines are compatible when drag & drop.
